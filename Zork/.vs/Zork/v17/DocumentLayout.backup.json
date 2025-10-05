@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBED4477-49F7-4D4A-A958-607FCABAF885}|Zork\\Zork.csproj|c:\\users\\will\\documents\\github\\dig4778lab6\\zork\\zork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBED4477-49F7-4D4A-A958-607FCABAF885}|Zork\\Zork.csproj|solutionrelative:zork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBED4477-49F7-4D4A-A958-607FCABAF885}|Zork\\Zork.csproj|c:\\users\\will\\documents\\github\\dig4778lab6\\zork\\zork\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBED4477-49F7-4D4A-A958-607FCABAF885}|Zork\\Zork.csproj|solutionrelative:zork\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBED4477-49F7-4D4A-A958-607FCABAF885}|Zork\\Zork.csproj|c:\\users\\will\\documents\\github\\dig4778lab6\\zork\\zork\\assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBED4477-49F7-4D4A-A958-607FCABAF885}|Zork\\Zork.csproj|solutionrelative:zork\\assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\Zork\\Room.cs",
+              "RelativeDocumentMoniker": "Zork\\Room.cs",
+              "ToolTip": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\Zork\\Room.cs",
+              "RelativeToolTip": "Zork\\Room.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T22:07:19.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Assert.cs",
+              "DocumentMoniker": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\Zork\\Assert.cs",
+              "RelativeDocumentMoniker": "Zork\\Assert.cs",
+              "ToolTip": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\Zork\\Assert.cs",
+              "RelativeToolTip": "Zork\\Assert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T22:05:04.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\Zork\\Program.cs",
+              "RelativeDocumentMoniker": "Zork\\Program.cs",
+              "ToolTip": "C:\\Users\\Will\\Documents\\GitHub\\DIG4778Lab6\\Zork\\Zork\\Program.cs",
+              "RelativeToolTip": "Zork\\Program.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAIsAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T20:41:23.949Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
